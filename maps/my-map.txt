@@ -1,0 +1,3 @@
+North <-> Center
+Center <-> South
+South <-> North
